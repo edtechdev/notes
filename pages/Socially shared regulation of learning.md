@@ -1,0 +1,4 @@
+- [[Self-regulated learning]]
+- [[Metacognition]]
+- [[Social cognition]]
+-
