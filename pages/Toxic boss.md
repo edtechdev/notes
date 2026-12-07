@@ -1,6 +1,7 @@
 - [[Toxic workplace]]
-- [[Management]]
+- [[Management]], [[Management education]]
 - [[Oppression in education]]
+-
 - https://youtu.be/m28OBk1o4d4
 - https://hbr.org/amp/2018/09/what-to-do-when-you-have-a-bad-boss
 - https://hbr.org/amp/2019/01/does-having-a-bad-boss-make-you-more-likely-to-be-one-yourself
