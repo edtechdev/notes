@@ -1,3 +1,3 @@
 - [[Knowledge management tool]]
 - [[Knowledge Management]]
--
+- [nodummd/nodum: Open-source, web-based knowledge base — Obsidian-style linked markdown notes, backlinks and a GPU-rendered knowledge graph. FastAPI + Next.js, multi-tenant and self-hostable, with real-time collaboration, canvas, publishing and a Web Clipper.](https://github.com/nodummd/nodum)
